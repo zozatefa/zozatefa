@@ -55,9 +55,6 @@ I'm an AI engineer and a computer science teaching assistant based in Mansoura, 
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=zozatefa&show_icons=true&hide_border=true&title_color=e75480&icon_color=e75480&text_color=555555&bg_color=FFF5F9" alt="GitHub stats" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zozatefa&layout=compact&hide_border=true&title_color=e75480&text_color=555555&bg_color=FFF5F9" alt="Top languages" />
-
 <img src="https://streak-stats.demolab.com?user=zozatefa&hide_border=true&background=FFF5F9&ring=E75480&fire=E75480&currStreakLabel=E75480&sideLabels=555555&dates=999999&currStreakNum=555555&sideNums=555555" alt="Streak" />
 
 </div>
