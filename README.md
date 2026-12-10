@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=ff9ec7&height=200&section=header&text=Alzhraa%20Tawfeeq&fontSize=44&fontColor=ffffff&fontAlignY=40&desc=AI%20Engineer%20%C2%B7%20CS%20Teaching%20Assistant&descAlignY=62&descSize=17" width="100%" alt="Alzhraa Tawfeeq" />
+<img src="assets/header-a-sakura.svg" width="100%" alt="Alzhraa Tawfeeq, AI Engineer and CS Teaching Assistant" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=19&pause=1400&color=E75480&center=true&vCenter=true&width=620&lines=AI+Engineer+%26+CS+Teaching+Assistant;Python+%C2%B7+TensorFlow+%C2%B7+PyTorch+%C2%B7+LlamaIndex;I+build+AI+agents+and+healthcare+automation" alt="What I do" />
 
